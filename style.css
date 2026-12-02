@@ -1,0 +1,35 @@
+:root{--gold:#D9A441;--beige:#E9DCC8;--brown:#76543A;--cream:#FFF8EC;--bg:#FFF8EC;--card:#fff;--tx:#3b2a1c;--mut:#76543A;--line:#E9DCC8;--nav:#FFF8EC;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#241a12;--card:#33261b;--tx:#f3e8d6;--mut:#D9A441;--line:#4a3828;--nav:#241a12;color-scheme:dark}}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.65 Lato,Arial,sans-serif}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;color:var(--brown);margin:0 0 .5rem;line-height:1.15}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h1,:root:not([data-theme="light"]) h2,:root:not([data-theme="light"]) h3{color:var(--gold)}}
+h1{font-size:clamp(2.2rem,6vw,3.6rem)}h2{font-size:2rem}h3{font-size:1.35rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--nav);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--nav);border-bottom:1px solid var(--line);z-index:9}
+.bar{max-width:1080px;margin:auto;padding:.7rem 1rem;display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between}
+.logo{font:600 1.6rem 'Cormorant Garamond',Georgia,serif;letter-spacing:.18em;color:var(--brown);text-decoration:none}
+.logo small{display:block;font:700 .55rem Lato,Arial;letter-spacing:.35em;color:var(--gold)}
+nav{display:flex;flex-wrap:wrap;gap:.25rem}nav a{padding:.4rem .8rem;border-radius:99px;text-decoration:none;color:var(--tx);font-weight:700;font-size:.9rem}
+nav a.on,nav a:hover{background:var(--gold);color:#3b2a1c}
+main{max-width:1080px;margin:auto;padding:1.5rem 1rem 3rem}
+.hero{text-align:center;padding:1.5rem 0}.hero p{max-width:620px;margin:.5rem auto 1rem;color:var(--mut)}
+.btn{display:inline-block;background:var(--brown);color:#FFF8EC;padding:.7rem 1.5rem;border-radius:99px;text-decoration:none;font-weight:700}
+.car{position:relative;overflow:hidden;border-radius:18px;aspect-ratio:16/8;background:var(--beige);margin:1rem 0}
+.car img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s}.car img.on{opacity:1}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:1.5rem 1rem .8rem;color:#fff;background:linear-gradient(transparent,rgba(40,25,10,.75));font:500 1.3rem 'Cormorant Garamond',Georgia,serif}
+.car button{position:absolute;top:50%;transform:translateY(-50%);border:0;background:rgba(255,248,236,.85);color:#3b2a1c;width:40px;height:40px;border-radius:50%;font-size:1.3rem;cursor:pointer}
+.prev{left:.6rem}.next{right:.6rem}.dots{position:absolute;bottom:.5rem;right:.8rem;display:flex;gap:6px}
+.dots i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.5);cursor:pointer}.dots i.on{background:var(--gold)}
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:1rem 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;padding:1.2rem}
+.card.p{padding:0}.card.p img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.card.p div{padding:1rem 1.2rem 1.3rem}
+.price{font:600 1.5rem 'Cormorant Garamond',Georgia,serif;color:var(--gold)}.tag{font-size:.8rem;color:var(--mut);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.sw{display:flex;flex-wrap:wrap;gap:.8rem}.sw div{flex:1 1 130px;border-radius:12px;padding:1.6rem .8rem .6rem;font-size:.85rem;font-weight:700;color:#3b2a1c;border:1px solid var(--line)}
+.split{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:center}.split img{width:100%;border-radius:16px}
+.logobox{background:var(--cream);border:1px solid var(--line);border-radius:16px;text-align:center;padding:2rem;color:#76543A}
+.logobox b{display:block;font:600 2.6rem 'Cormorant Garamond',Georgia,serif;letter-spacing:.2em}.logobox span{font-size:.7rem;letter-spacing:.4em;color:#D9A441;font-weight:700}
+.tl{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));counter-reset:s}.tl .card{border-top:4px solid var(--gold)}
+.sec{margin-top:2.2rem}ul{padding-left:1.2rem}
+footer{background:var(--brown);color:#FFF8EC;text-align:center;padding:1.8rem 1rem;font-size:.9rem}footer b{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.3rem;letter-spacing:.15em}
